@@ -1,0 +1,21 @@
+{
+  "collection": "coursemate-bd00660355c9409f85ca022843fbac3c",
+  "index_config": {
+    "format_version": 1,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "chunk_size": 700,
+    "chunk_overlap": 100
+  },
+  "documents": {
+    "c5421d6c7454be3d0447463f1530355c81903c152e3091bf0e157ffb19e1774f": {
+      "document_id": "c5421d6c7454be3d0447463f1530355c81903c152e3091bf0e157ffb19e1774f",
+      "filename": "sample_computing_notes.pdf",
+      "page_count": 3,
+      "text_pages": 3,
+      "low_text_pages": [],
+      "ocr_unresolved_pages": [],
+      "chunk_count": 6
+    }
+  }
+}
